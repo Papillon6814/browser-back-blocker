@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>Browser Back Blocker</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="header">
+        <div class="title">Browser Back Blocker</div>
+        <div class="status" id="status">OFF</div>
+      </div>
+
+      <label class="toggle">
+        <input type="checkbox" id="toggle" />
+        <span class="slider"></span>
+      </label>
+
+      <p class="hint" id="hint">
+        ONにすると、戻る操作（戻るボタン・<kbd>⌘+[</kbd>・トラックパッドのスワイプ等）をブロックします。
+      </p>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
